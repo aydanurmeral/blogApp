@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head.ejs') %>
+</head>
+<body>
+  <%- include('../partials/nav') %>
+
+  <div class="container mt-3 text-center">
+    <div class="row">
+      <div class="col-md-12 mt-3">
+        <div class="alert alert-secondary ">
+          <p class="mb-3">
+            <b><%= category.name %></b> <br> isimli kategori kaydını silmek istiyor musunuz?
+          </p>
+          <form method="POST">
+                            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+
+            <input type="hidden" name="categoryid" value="<%= category.id %>">
+            <button class="btn btn-danger" type="submit">Evet, Sil</button>
+            <a href="/admin/categories" class="btn btn-primary">Vazgeç</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
+

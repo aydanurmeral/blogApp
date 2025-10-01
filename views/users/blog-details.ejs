@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('../partials/head.ejs') %>
+</head>
+<body>
+    
+    <%- include('../partials/nav') %>
+
+
+    <div class="container mt-3">
+        <div class="card">
+            <div class="card-body">
+                        <div class="row">
+            <div class="col-md-4">
+                <img src="/static/images/<%= blog.resim %>" class="img-fluid" alt="">
+
+            </div>
+            <div class="col-md-8">
+                <h1 class="h3 mb-3"><%=blog.baslik%>
+                    <p style="font-size: 1rem;"><%= blog.altbaslik %></p>
+                    <hr>
+
+                </h1>
+                
+            </div>
+        </div>
+        <div class="row">
+            <div class="clo md-12">
+                 <p style="font-size: 1rem;"><%- blog.aciklama %></p>
+            </div>
+        </div>
+    </div>
+            </div>
+        </div>
+
+</body>
+</html>
+

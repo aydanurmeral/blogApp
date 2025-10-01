@@ -1,0 +1,20 @@
+require("dotenv").config(); // env yükle
+
+const config = {
+  db: {
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
+  },
+  email: {
+    username: process.env.EMAIL_USER,
+    password: process.env.EMAIL_PASS,
+    from: process.env.EMAIL_FROM,
+  },
+  jwt: {
+    privateKey: process.env.JWT_PRIVATE_KEY,
+  }
+};
+
+module.exports = config;
